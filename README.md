@@ -25,3 +25,19 @@ Aquest és el meu espai a **GitHub**, on comparteixo projectes, activitats i apr
 --- 
 ✨ *“ No deixis mai de créixer, perquè el món mai deixa de canviar..”*
 
+
+# LINKS PROJECTES
+
+[PROJECTE 2](https://github.com/polabenza/Projecte-2-Consultoria-EverPia)
+
+[PROJECTE 3](https://github.com/polabenza/Projecte-03---Sobreviure-en-una-Empresa-IT)
+
+[PROJECTE 3](https://github.com/polabenza/Projecte-4---Consultoria-Everpia-III)
+
+[PROJECTE 5](https://github.com/polabenza/projecte5-polabenza)
+
+[PROJECTE 6](https://github.com/polabenza/projecte6-polabenza)
+
+[PROJECTE 7](https://github.com/polabenza/projecte-7-polabenza)
+
+[PROJECTE 8](https://github.com/polabenza/projecte-8-polabenza)
